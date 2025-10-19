@@ -1,0 +1,45 @@
+---
+import Container from '../Container.astro';
+import Button from '../Button.astro';
+---
+
+<section class="bg-ctp-red w-full">
+  <Container class="px-4 !py-8">
+    <h1
+      class="text-4xl font-bold leading-tight text-balance text-center md:text-left text-ctp-crust sm:text-5xl mb-4"
+    >
+      Support on Patreon!
+    </h1>
+    <ul
+      class="text-ctp-mantle text-xl list-disc list-inside max-w-md space-y-1 mb-4"
+    >
+      <li>Sneak peeks</li>
+      <li>
+        Special role on the <a
+          href="https://luis.luihh.dev/discord"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="underline"
+          >Discord server</a
+        >
+      </li>
+      <li>25% cooldown reduction</li>
+      <li>
+        Animated global badge <img
+          class="inline-block size-8"
+          src="./supporter.gif"
+          alt="Supporter badge"
+        />
+      </li>
+    </ul>
+    <div class="flex justify-center md:justify-start">
+      <Button
+        href="https://patreon.com/Luihh"
+        color="rosewater"
+        target="_blank"
+        rel="noopener noreferrer"
+        >Become a Supporter!</Button
+      >
+    </div>
+  </Container>
+</section>

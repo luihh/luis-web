@@ -1,0 +1,28 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Container from '../components/Container.astro';
+
+import Hero from '../components/Hero.astro';
+import Patreon from '../components/sections/Patreon.astro';
+import Features from '../components/sections/Features.astro';
+import CTA from '../components/sections/CTA.astro';
+---
+
+<Layout
+  title="Luis"
+  description="Geometry Dash Fishing Discord Bot."
+>
+  <main class="px-4">
+    <Container class="pt-32">
+      <Hero />
+    </Container>
+
+    <Features />
+  </main>
+
+  <Patreon />
+
+  <Container class="px-4">
+    <CTA />
+  </Container>
+</Layout>
