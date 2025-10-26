@@ -3,89 +3,76 @@ import Container from '../Container.astro';
 import Card from '../Card.astro';
 ---
 
-<Container class="sm:columns-2">
-  <div class="grid gap-4 mb-4">
-    <div>
-      <Card
-        title="Fishing"
-        img="./screenshots/fish.webp"
-        alt="/fish command"
+<Container class="grid sm:grid-cols-2 gap-4">
+  <div class="flex flex-col gap-4">
+    <Card
+      title="Fishing"
+      img="./screenshots/fish.webp"
+      alt="/fish command"
+    >
+      Fish for <strong class="text-ctp-red">Extreme Demons</strong> to <strong
+        class="text-ctp-yellow">earn points</strong
       >
-        Fish for <strong class="text-ctp-red">Extreme Demons</strong> to <strong
-          class="text-ctp-yellow">earn points</strong
-        >
-        based on their difficulty on the <strong
-          class="text-ctp-peach underline"
-          ><a
-            href="https://aredl.net"
-            target="_blank"
-            rel="noopener noreferrer"
-            >AREDL</a
-          ></strong
-        >
-      </Card>
-    </div>
-    <div>
-      <Card
-        title="Versus"
-        img="./screenshots/fish-versus.webp"
-        alt="/fish-versus command"
+      based on their difficulty on the <strong class="text-ctp-peach underline"
+        ><a
+          href="https://aredl.net"
+          target="_blank"
+          rel="noopener noreferrer"
+          >AREDL</a
+        ></strong
       >
-        <strong class="text-ctp-sapphire">3 rounds</strong> of fish for each player.
-        The one with <strong class="text-ctp-yellow">most total points</strong>
-        <strong class="text-ctp-peach">wins them all</strong>!
-      </Card>
-    </div>
-    <div>
-      <Card
-        title="UFOK Demons"
-        img="./screenshots/ufok-demon.webp"
-        alt="/fish command"
-      >
-        There is a <strong class="text-ctp-peach">small probability</strong>
-        to fish <strong class="text-ctp-mauve">special levels</strong> called
-        <strong class="text-ctp-red">UFOK Demons</strong> that gives you <strong
-          class="text-ctp-yellow">1000 points</strong
-        >!
-      </Card>
-    </div>
+    </Card>
+    <Card
+      title="Versus"
+      img="./screenshots/fish-versus.webp"
+      alt="/fish-versus command"
+    >
+      <strong class="text-ctp-sapphire">3 rounds</strong> of fish for each player.
+      The one with <strong class="text-ctp-yellow">most total points</strong>
+      <strong class="text-ctp-peach">wins them all</strong>!
+    </Card>
+    <Card
+      title="UFOK Demons"
+      img="./screenshots/ufok-demon.webp"
+      alt="/fish command"
+    >
+      There is a <strong class="text-ctp-peach">small probability</strong>
+      to fish <strong class="text-ctp-mauve">special levels</strong> called
+      <strong class="text-ctp-red">UFOK Demons</strong> that gives you <strong
+        class="text-ctp-yellow">1000 points</strong
+      >!
+    </Card>
   </div>
-  <div class="grid gap-4">
-    <div>
-      <Card
-        title="Badges"
-        img="./screenshots/badges.webp"
-        alt="badges"
-        >You can collect <strong class="text-ctp-mauve">badges</strong> and <strong
-          class="text-ctp-maroon">achievements</strong
-        > by <strong class="text-ctp-blue">fishing</strong> and playing <strong
-          class="text-ctp-yellow">minigames</strong
-        >!
-      </Card>
-    </div>
-    <div>
-      <Card
-        title="Plinko"
-        img="https://luihh.dev/plinko.webp"
-        alt="/plinko command"
-      >
-        Every block has a <strong class="text-ctp-red">50% chance</strong> of going
-        either <strong class="text-ctp-peach">left or right</strong>, how far
-        will you go?
-      </Card>
-    </div>
-    <div>
-      <Card
-        title="Lucky Blocks"
-        img="./screenshots/luckyblock.webp"
-        alt="/luckyblock command"
-      >
-        Open boxes with a chance to win <strong class="text-ctp-yellow"
-          >points</strong
-        >, <strong class="text-ctp-mauve">badges</strong>, or <strong
-          class="text-ctp-red">special rewards</strong
-        >!
-      </Card>
-    </div>
+  <div class="flex flex-col gap-4">
+    <Card
+      title="Badges"
+      img="./screenshots/badges.webp"
+      alt="badges"
+      >You can collect <strong class="text-ctp-mauve">badges</strong> and <strong
+        class="text-ctp-maroon">achievements</strong
+      > by <strong class="text-ctp-blue">fishing</strong> and playing <strong
+        class="text-ctp-yellow">minigames</strong
+      >!
+    </Card>
+    <Card
+      title="Plinko"
+      img="./screenshots/plinko.webp"
+      alt="/plinko command"
+    >
+      Every block has a <strong class="text-ctp-red">50% chance</strong> of going
+      either <strong class="text-ctp-peach">left or right</strong>, how far will
+      you go?
+    </Card>
+    <Card
+      title="Lucky Blocks"
+      img="./screenshots/luckyblock.webp"
+      alt="/luckyblock command"
+    >
+      Open boxes with a chance to win <strong class="text-ctp-yellow"
+        >points</strong
+      >, <strong class="text-ctp-mauve">badges</strong>, or <strong
+        class="text-ctp-red">special rewards</strong
+      >!
+    </Card>
   </div>
 </Container>
