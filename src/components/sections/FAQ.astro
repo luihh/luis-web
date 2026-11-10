@@ -1,0 +1,72 @@
+---
+import Container from '../Container.astro';
+
+const faqs = [
+  {
+    q: 'What is Luis?',
+    a: 'Luis is a Discord bot that turns Geometry Dash levels into a fishing game. Use /fish to catch Extreme Demons, earning points based on their difficulty on the AREDL.',
+  },
+  {
+    q: 'How do I add Luis to my server?',
+    a: 'Click "Add to server" at the top of this page and authorize Luis with your Discord account. It only takes a few seconds, and the bot is completely free.',
+  },
+  {
+    q: 'How do points work?',
+    a: 'Every level you fish is worth points based on its position on the AREDL (All Rated Extreme Demon List). The harder the demon, the more points you earn.',
+  },
+  {
+    q: 'What are UFOK Demons?',
+    a: 'UFOK Demons are rare special levels that can be fished with a small probability. Catching one gives you 1000 points!',
+  },
+  {
+    q: 'What can I do besides fishing?',
+    a: 'Challenge other players with /fish-versus, play minigames like /plinko and /luckyblock, and collect badges and achievements along the way.',
+  },
+  {
+    q: 'Is Luis free?',
+    a: 'Yes, everything on Luis is completely free. Supporting the bot on Patreon gives perks like sneak peeks, a special role on the Discord server and a 25% cooldown reduction.',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((faq) => ({
+    '@type': 'Question',
+    name: faq.q,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: faq.a,
+    },
+  })),
+};
+---
+
+<Container class="px-4">
+  <h2 class="text-4xl font-bold text-ctp-text mb-8 text-center text-balance">
+    Frequently Asked Questions
+  </h2>
+
+  <div class="flex flex-col gap-4">
+    {faqs.map((faq) => (
+      <details class="group bg-ctp-surface0 p-6 rounded-2xl">
+        <summary class="flex cursor-pointer items-center justify-between gap-4 text-lg font-semibold text-ctp-text list-none [&::-webkit-details-marker]:hidden">
+          {faq.q}
+          <span
+            class="text-2xl text-ctp-subtext0 transition-transform group-open:rotate-45"
+            aria-hidden="true"
+          >
+            +
+          </span>
+        </summary>
+        <p class="mt-4 text-lg text-pretty text-ctp-subtext1">{faq.a}</p>
+      </details>
+    ))}
+  </div>
+</Container>
+
+<script
+  is:inline
+  type="application/ld+json"
+  set:html={JSON.stringify(faqSchema)}
+/>

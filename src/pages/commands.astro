@@ -1,0 +1,153 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Container from '../components/Container.astro';
+import Button from '../components/Button.astro';
+
+const commands = [
+  {
+    name: '/fish',
+    description: 'Fish a random Extreme Demon and earn points!',
+  },
+  {
+    name: '/fish-versus',
+    description:
+      '3 rounds of fish for each player. The one with the most total points wins them all!',
+  },
+  {
+    name: '/halloffame',
+    description: 'Shows the UFOK Demons fished in the server.',
+  },
+  {
+    name: '/hardests',
+    description: 'Leaderboard of the hardest fished levels.',
+  },
+  {
+    name: '/leaderboard',
+    description: 'Leaderboard of fished levels.',
+  },
+  {
+    name: '/plinko',
+    description:
+      'Drop a ball down the plinko board. Every block has a 50% chance of going either left or right — how far will you go?',
+  },
+  {
+    name: '/luckyblock',
+    description:
+      'Open boxes with a chance to win points, badges, or special rewards!',
+  },
+  {
+    name: '/cooldowns',
+    description: 'Shows your active cooldowns.',
+  },
+  {
+    name: '/vault',
+    description: 'Redeem secret codes.',
+  },
+  {
+    name: '/profile',
+    description: 'Shows your profile.',
+  },
+  {
+    name: '/profilecolor',
+    description: 'Change the embed color of your profile.',
+  },
+  {
+    name: '/achievements',
+    description: 'Shows all your achievements.',
+  },
+  {
+    name: '/badges',
+    description: 'Shows all your badges.',
+  },
+  {
+    name: '/inventory view',
+    description: 'Shows your inventory.',
+  },
+  {
+    name: '/inventory use',
+    description: 'Use an item from your inventory.',
+  },
+  {
+    name: '/donate',
+    description: 'Donate points to another player.',
+  },
+  {
+    name: '/roulette',
+    description:
+      'Each time you run the command, there is a 1 in 6 chance of receiving a 1h timeout.',
+  },
+  {
+    name: '/ultraroulette',
+    description:
+      'Each time you run the command, there is a 1 in 24 chance of receiving a 24h timeout.',
+  },
+  {
+    name: '/roulette-versus',
+    description:
+      'The game starts with a 1 in 6 chance that decreases each round until a player dies.',
+  },
+  {
+    name: '/user-settings',
+    description: 'Change the user settings (command notifications).',
+  },
+  {
+    name: '/server-settings',
+    description:
+      '(SERVER ADMIN COMMAND) Change the server settings (language and whether losing a /roulette times out the player).',
+  },
+  {
+    name: '/patreon',
+    description: 'Get information about Patreon.',
+  },
+  {
+    name: '/about',
+    description: 'Get information about the bot.',
+  },
+  {
+    name: '/help',
+    description: 'Get information about all commands.',
+  },
+];
+---
+
+<Layout
+  title="Luis Bot Commands – Geometry Dash Fishing Bot"
+  description="List of commands for Luis, the Geometry Dash fishing Discord bot: /fish, /fish-versus, /plinko and /luckyblock."
+>
+  <Container class="px-4 pt-28">
+    <h1 class="text-4xl font-bold text-ctp-text mb-2">Luis Bot Commands</h1>
+    <p class="text-xl text-pretty text-ctp-subtext1 mb-8">
+      Everything you need to start fishing{' '}
+      <strong class="text-ctp-yellow">Extreme Demons</strong>, challenge your
+      friends and collect badges with{' '}
+      <strong class="text-ctp-blue">Luis</strong>, the Geometry Dash fishing
+      bot.
+    </p>
+
+    <div class="flex flex-col gap-4">
+      {commands.map((command) => (
+        <div class="flex flex-col items-start gap-2 bg-ctp-surface0 p-6 rounded-2xl">
+          <h2 class="text-2xl font-bold text-ctp-text">
+            <code class="text-ctp-blue">{command.name}</code>
+          </h2>
+          <p class="text-lg text-pretty text-ctp-subtext1">
+            {command.description}
+          </p>
+        </div>
+      ))}
+    </div>
+
+    <div class="flex flex-col items-center text-center mt-16">
+      <h2 class="text-4xl font-bold text-ctp-text mb-4 text-balance">
+        Ready to try them out?
+      </h2>
+      <Button
+        href="https://luis.luihh.dev/invite"
+        color="blue"
+        class="text-xl"
+      >
+        Have fun with Luis!
+      </Button>
+    </div>
+  </Container>
+</Layout>

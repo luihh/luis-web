@@ -5,12 +5,36 @@ import Container from '../components/Container.astro';
 import Hero from '../components/Hero.astro';
 import Patreon from '../components/sections/Patreon.astro';
 import Features from '../components/sections/Features.astro';
+import FAQ from '../components/sections/FAQ.astro';
 import CTA from '../components/sections/CTA.astro';
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: 'Luis',
+  applicationCategory: 'GameApplication',
+  applicationSubCategory: 'Discord bot',
+  operatingSystem: 'Discord',
+  url: 'https://luis.luihh.dev',
+  image: 'https://luis.luihh.dev/luis-header.webp',
+  description:
+    'A Geometry Dash fishing Discord bot. Fish for Extreme Demons, earn points, collect badges and play minigames.',
+  offers: {
+    '@type': 'Offer',
+    price: '0',
+    priceCurrency: 'USD',
+  },
+  author: {
+    '@type': 'Person',
+    name: 'Luihh',
+    url: 'https://luihh.dev',
+  },
+};
 ---
 
 <Layout
-  title="Luis - a cool Geometry Dash Fishing Bot"
-  description="Geometry Dash Fishing Discord Bot."
+  title="Luis – Geometry Dash Fishing Bot"
+  description="Luis is a Geometry Dash fishing Discord bot. Fish for Extreme Demons, earn points, collect badges and play minigames like Versus, Plinko and Lucky Blocks."
 >
   <main class="px-4">
     <Container class="pt-32">
@@ -20,9 +44,17 @@ import CTA from '../components/sections/CTA.astro';
     <Features />
   </main>
 
+  <FAQ />
+
   <Patreon />
 
   <Container class="px-4">
     <CTA />
   </Container>
 </Layout>
+
+<script
+  is:inline
+  type="application/ld+json"
+  set:html={JSON.stringify(schema)}
+/>

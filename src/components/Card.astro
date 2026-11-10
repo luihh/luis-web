@@ -1,5 +1,5 @@
 ---
-const { title, img, alt } = Astro.props;
+const { title, img, alt, width, height } = Astro.props;
 ---
 
 <div
@@ -8,6 +8,8 @@ const { title, img, alt } = Astro.props;
   <img
     src={img}
     alt={alt}
+    width={width}
+    height={height}
     class="w-full max-w-md mx-auto rounded-lg shadow-lg"
   />
 

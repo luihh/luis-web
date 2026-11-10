@@ -5,18 +5,22 @@ import Button from './Button.astro';
 <div class="flex flex-col md:flex-row items-center gap-8 text-center md:text-left">
   <div class="w-full md:w-1/2">
     <img
-      src="./luis.webp"
-      alt="Luis bot"
+      src="/luis.webp"
+      alt="Luis bot profile picture"
+      width={1024}
+      height={1024}
       class="w-full max-w-2xs mx-auto rounded-lg shadow-lg rotate-2 animate-float order-2 md:order-1"
     />
   </div>
 
   <div class="w-full md:w-1/2 order-1 md:order-2">
-    <h2 class="text-4xl font-bold text-ctp-text mb-2">Luis</h2>
-    <p class="text-ctp-subtext1 text-xl text-pretty">
-      a cool <strong class="text-ctp-yellow">Geometry Dash</strong>
-      <strong class="text-ctp-blue"> Fishing Bot</strong>
-    </p>
+    <h1 class="text-4xl font-bold text-ctp-text">
+      Luis
+      <span class="mt-1 block text-xl font-normal text-pretty text-ctp-subtext1">
+        a cool <strong class="text-ctp-yellow">Geometry Dash</strong>
+        <strong class="text-ctp-blue"> Fishing Bot</strong>
+      </span>
+    </h1>
     <p class="text-ctp-overlay1 text-pretty mb-4">
       and yeah, that's the bot's profile picture lmao
     </p>

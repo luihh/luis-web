@@ -9,16 +9,24 @@ import Button from './Button.astro';
       class="flex items-center space-x-3 rtl:space-x-reverse"
     >
       <img
-        src="./luis.webp"
+        src="/luis.webp"
         class="h-8 rounded-full"
         alt="Luis bot"
+        width={32}
+        height={32}
       />
       <span class="self-center text-2xl font-semibold whitespace-nowrap text-ctp-text">
         Luis
       </span>
     </a>
 
-    <div class="flex md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse">
+    <div class="flex gap-4 md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse items-center">
+      <a
+        href="/commands"
+        class="text-ctp-subtext1 hover:text-ctp-text transition text-sm"
+      >
+        Commands
+      </a>
       <Button
         href="https://luis.luihh.dev/invite"
         color="blue"
